@@ -1,0 +1,10 @@
+{
+  "ready": true,
+  "note": "All four 30-second chapter videos (part1..part4_30s_story.mp4) are in this folder.",
+  "parts": {
+    "1": "part1_30s_story.mp4",
+    "2": "part2_30s_story.mp4",
+    "3": "part3_30s_story.mp4",
+    "4": "part4_30s_story.mp4"
+  }
+}

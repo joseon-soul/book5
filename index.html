@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hana's Time-Slip to Joseon · Book 5 — Four Seasons in Seorak</title>
+<meta name="description" content="Watch the animated chapters of Hana's Time-Slip to Joseon, Book 5 — Four Seasons in Seorak — and see real photographs of Sinheungsa Temple, Biryong Falls, Ulsanbawi and Bongjeongam by Joseon Soul.">
+<meta name="theme-color" content="#f6ecd8">
+<style>
+  :root{
+    --parchment:#f7edd9;
+    --parchment-deep:#efe0c4;
+    --cream:#fdf7ec;
+    --ink:#2e2018;
+    --ink-soft:#5c4432;
+    --gold:#b0803e;
+    --gold-soft:#c9a56d;
+    --line:#d8c3a2;
+    --shadow:0 18px 40px rgba(74,48,26,.16);
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+    --kr:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    min-height:100vh;
+    color:var(--ink);
+    font-family:var(--serif);
+    background:
+      radial-gradient(120% 70% at 50% -10%, #fffaf0 0%, rgba(255,250,240,0) 60%),
+      radial-gradient(90% 60% at 10% 100%, #f0dfbf 0%, rgba(240,223,191,0) 65%),
+      radial-gradient(80% 60% at 95% 15%, #f3e4c8 0%, rgba(243,228,200,0) 60%),
+      var(--parchment);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='180' height='180' filter='url(%23n)' opacity='0.22'/></svg>");
+    mix-blend-mode:multiply;
+  }
+  .wrap{position:relative;z-index:1;max-width:680px;margin:0 auto;padding:26px 18px 56px}
+
+  /* ---------- hero ---------- */
+  .hero{text-align:center;padding:6px 0 18px}
+  .kicker{margin:0;font-family:var(--kr);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+  .hero h1{margin:12px 0 0;font-weight:700;line-height:1.02;font-size:clamp(34px,10.5vw,52px);letter-spacing:.005em;color:#3a2618;text-shadow:0 1px 0 #fff8ec, 0 -1px 0 rgba(88,56,30,.12)}
+  .hero h1 span{display:block;font-size:.86em;font-style:italic;font-weight:400;letter-spacing:.01em}
+  .rule{display:flex;align-items:center;justify-content:center;gap:12px;margin:16px 0 14px}
+  .rule i{display:block;height:1px;width:58px;background:linear-gradient(90deg,rgba(176,128,62,0),var(--gold-soft))}
+  .rule i:last-child{background:linear-gradient(90deg,var(--gold-soft),rgba(176,128,62,0))}
+  .rule b{width:7px;height:7px;background:var(--gold);transform:rotate(45deg);display:block;border-radius:1px}
+  .subtitle{margin:0;font-size:clamp(16px,4.4vw,20px);font-style:italic;color:var(--ink-soft)}
+  .lede{margin:14px auto 0;max-width:470px;font-size:15.5px;line-height:1.55;color:#6a5140}
+
+  /* ---------- tabs ---------- */
+  .tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:22px 0 18px}
+  .tab{appearance:none;border:1px solid var(--line);cursor:pointer;background:rgba(253,247,236,.72);color:#7a5f45;border-radius:12px;padding:9px 4px 10px;font-family:var(--serif);transition:transform .18s ease, box-shadow .18s ease, background .18s ease, color .18s ease}
+  .tab small{display:block;font-size:8.6px;letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin-bottom:3px;font-family:var(--kr)}
+  .tab strong{display:block;font-size:16px;font-weight:700;line-height:1.1;letter-spacing:.02em}
+  .tab[aria-selected="true"]{background:linear-gradient(180deg,#4a3122,#332215);border-color:#332215;color:#fdf3e2;box-shadow:0 8px 18px rgba(58,38,24,.28);transform:translateY(-1px)}
+  .tab:active{transform:translateY(0)}
+
+  /* ---------- video stage ---------- */
+  .stage{position:relative;border-radius:18px;overflow:hidden;background:#1d1410;border:1px solid #3b281b;box-shadow:var(--shadow), 0 0 0 6px rgba(255,250,240,.55)}
+  .stage::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:18px;box-shadow:inset 0 0 40px rgba(0,0,0,.45)}
+  video{display:block;width:100%;height:auto;max-height:70vh;background:#1d1410}
+  video[hidden]{display:none}
+  .video-slot{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;padding:46px 22px;min-height:220px;color:#f2e2c8;background:
+      radial-gradient(70% 90% at 50% 0%, rgba(255,205,120,.20), rgba(255,205,120,0) 70%),
+      linear-gradient(180deg,#2b1c13,#1d1410)}
+  .video-slot[hidden]{display:none}
+  .slot-play{width:58px;height:58px;border-radius:50%;border:1px solid rgba(233,197,143,.55);display:flex;align-items:center;justify-content:center;font-size:20px;color:#f6d9a6;background:rgba(255,220,160,.08);margin-bottom:8px;padding-left:4px}
+  .slot-kicker{margin:0;font-family:var(--kr);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-soft)}
+  .slot-title{margin:2px 0 0;font-size:22px;font-style:italic;color:#fbf0dd}
+  .slot-note{margin:2px auto 0;max-width:360px;font-size:13.5px;line-height:1.5;color:#c8b293}
+
+  /* ---------- chapter card ---------- */
+  .card{position:relative;margin-top:18px;background:linear-gradient(180deg,rgba(255,252,245,.96),rgba(250,240,222,.96));border:1px solid var(--line);border-radius:16px;padding:20px 20px 18px;box-shadow:0 10px 24px rgba(74,48,26,.10)}
+  .part-no{margin:0 0 6px;font-family:var(--kr);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+  .card h2{margin:0;font-size:clamp(22px,6vw,28px);font-weight:700;line-height:1.15;color:#3a2618}
+  .kr{margin:4px 0 0;font-family:var(--kr);font-size:14px;color:#8a6c4c;letter-spacing:.02em}
+  .card p.story{margin:12px 0 0;font-size:16px;line-height:1.62;color:#4a3729}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+  .chip{font-family:var(--kr);font-size:11.5px;color:#6b5137;background:rgba(232,214,182,.55);border:1px solid #e0cba8;border-radius:999px;padding:4px 10px}
+  .maps-btn{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:16px;padding:13px 16px;border-radius:13px;text-decoration:none;font-family:var(--kr);font-weight:700;font-size:14px;letter-spacing:.01em;color:#fdf3e2;background:linear-gradient(180deg,#5b3d29,#3a2618);box-shadow:0 8px 18px rgba(58,38,24,.22);border:1px solid #332215}
+  .maps-btn svg{width:16px;height:16px;flex:none}
+  .maps-btn:active{transform:translateY(1px)}
+  .maps-note{margin:8px 2px 0;font-family:var(--kr);font-size:11.5px;color:#8a7060;text-align:center}
+
+  /* ---------- photo gallery ---------- */
+  .gallery-head{margin:26px 2px 10px}
+  .gallery-head h3{margin:0;font-size:21px;font-weight:700;color:#3a2618}
+  .gallery-head .hint{display:block;margin-top:3px;font-family:var(--kr);font-size:11.5px;color:#8a7060}
+  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .photo{appearance:none;padding:0;margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fffaf0;cursor:pointer;text-align:left;display:flex;flex-direction:column;box-shadow:0 8px 18px rgba(74,48,26,.10);position:relative}
+  .photo img{display:block;width:100%;height:150px;object-fit:cover}
+  .photo .photo-cap{display:block;padding:8px 10px 10px;font-size:13px;line-height:1.35;color:#4a3729}
+  .photo .photo-cap small{display:block;margin-top:4px;font-family:var(--kr);font-size:10.5px;color:#93785d}
+  .photo .zoom{position:absolute;top:8px;right:8px;width:27px;height:27px;border-radius:50%;background:rgba(29,20,16,.62);color:#fdf3e2;font-size:13px;display:flex;align-items:center;justify-content:center;pointer-events:none}
+  .photo:active img{opacity:.9}
+
+  /* ---------- credits ---------- */
+  .credits{margin-top:22px;padding:15px 18px 13px;border:1px dashed #d5bf9d;border-radius:14px;background:rgba(253,247,236,.55)}
+  .credits h3{margin:0 0 8px;font-family:var(--kr);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+  .credits ul{margin:0;padding:0;list-style:none}
+  .credits li{margin:0 0 7px;font-size:12.5px;line-height:1.45;color:#6b5137}
+  .credits li:last-child{margin-bottom:0}
+  .credits .ct{display:block;font-size:13px;color:#4a3729}
+  .credits a{color:#7a5836;text-decoration:underline;text-decoration-color:#d9c2a0;text-underline-offset:2px}
+
+  /* ---------- pager ---------- */
+  .pager{display:flex;gap:10px;margin-top:16px}
+  .pager button{flex:1;appearance:none;cursor:pointer;font-family:var(--kr);font-size:13px;letter-spacing:.02em;color:#4a3122;background:rgba(253,247,236,.8);border:1px solid var(--line);border-radius:12px;padding:12px 10px}
+  .pager button:disabled{opacity:.38;cursor:default}
+  .pager button:not(:disabled):active{background:#f3e6cd}
+
+  /* ---------- footer ---------- */
+  footer{margin-top:30px;text-align:center;color:#8a7060}
+  footer .books{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;font-size:14px;margin-bottom:10px}
+  footer a{color:#7a5836;text-decoration:none;border-bottom:1px solid #d9c2a0;padding-bottom:1px}
+  footer .by{font-family:var(--kr);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#a08a6f}
+  footer .fine{margin:10px auto 0;max-width:420px;font-family:var(--kr);font-size:11px;line-height:1.55;color:#a08a6f}
+
+  /* ---------- lightbox ---------- */
+  .lightbox{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:14px;background:#150e0a;color:#f6ead7}
+  .lightbox[hidden]{display:none}
+  .lb-figure{margin:0;max-width:min(100%,640px);max-height:100%;display:flex;flex-direction:column;align-items:center}
+  .lb-figure img{display:block;max-width:100%;max-height:64vh;width:auto;height:auto;border-radius:10px;box-shadow:0 18px 50px rgba(0,0,0,.6);background:#120c09}
+  .lb-figure figcaption{width:100%;padding:12px 6px 4px;text-align:center}
+  .lb-count{margin:0 0 6px;font-family:var(--kr);font-size:10px;letter-spacing:.2em;color:var(--gold-soft)}
+  .lb-title{margin:0;font-size:18px;font-style:italic;color:#fbf0dd}
+  .lb-cap{margin:6px 0 0;font-size:14px;line-height:1.5;color:#e2cfb4}
+  .lb-credit{margin:8px 0 0;font-family:var(--kr);font-size:11.5px;line-height:1.5;color:#b79e7f}
+  .lb-credit a{color:#e8c995}
+  .lb-close{position:absolute;top:10px;right:10px;width:42px;height:42px;border-radius:50%;border:1px solid rgba(233,197,143,.4);background:rgba(29,20,16,.7);color:#fdf3e2;font-size:24px;line-height:1;cursor:pointer}
+  .lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:60px;border-radius:12px;border:1px solid rgba(233,197,143,.35);background:rgba(29,20,16,.6);color:#fdf3e2;font-size:32px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+  .lb-prev{left:8px}
+  .lb-next{right:8px}
+  .lb-nav:disabled{opacity:.25;cursor:default}
+
+  @media (hover:hover){
+    .tab:hover{border-color:var(--gold-soft);color:#5f452e}
+    .tab[aria-selected="true"]:hover{color:#fdf3e2}
+    .pager button:not(:disabled):hover{background:#f6ead2}
+    .photo:hover{border-color:var(--gold-soft);box-shadow:0 10px 22px rgba(74,48,26,.16)}
+    .maps-btn:hover{background:linear-gradient(180deg,#684630,#452e1e)}
+  }
+  @media (min-width:560px){
+    .wrap{padding:44px 28px 64px}
+    .card{padding:24px 26px 22px}
+    .photo img{height:190px}
+    .gallery{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <p class="kicker">The Hana Adventure Coloring Series · Book Five</p>
+    <h1>Hana's Time-Slip <span>to Joseon</span></h1>
+    <div class="rule" aria-hidden="true"><i></i><b></b><i></i></div>
+    <p class="subtitle">Book 5 · Four Seasons in Seorak</p>
+    <p class="lede">One full turning of the year on Mount Seorak, told in English. Open the chapter in your coloring book, watch its story, then see the real places in field photographs — and find them on the map.</p>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Story parts">
+    <button class="tab" role="tab" data-part="1" aria-selected="true"><small>Spring</small><strong>One</strong></button>
+    <button class="tab" role="tab" data-part="2" aria-selected="false"><small>Summer</small><strong>Two</strong></button>
+    <button class="tab" role="tab" data-part="3" aria-selected="false"><small>Autumn</small><strong>Three</strong></button>
+    <button class="tab" role="tab" data-part="4" aria-selected="false"><small>Winter</small><strong>Four</strong></button>
+  </nav>
+
+  <div class="stage">
+    <video id="player" controls playsinline preload="metadata" hidden aria-label="Animated story chapter">
+      <source id="source" type="video/mp4">
+      Your browser cannot play this video. You can still enjoy the story in the book.
+    </video>
+    <div class="video-slot" id="videoSlot" aria-live="polite">
+      <div class="slot-play" aria-hidden="true">▶</div>
+      <p class="slot-kicker">Chapter video · 30 seconds</p>
+      <p class="slot-title" id="slotTitle">Part One · The Mountain Wakes</p>
+      <p class="slot-note">The animated chapter will appear here when it is ready. Meanwhile, look at the real mountain below.</p>
+    </div>
+  </div>
+
+  <section class="card" aria-live="polite">
+    <p class="part-no" id="partNo">Part One · Spring</p>
+    <h2 id="partTitle">The Mountain Wakes</h2>
+    <p class="kr" id="partKr">봄 · 산이 깨어나다</p>
+    <p class="story" id="partStory"></p>
+    <div class="chips" id="partChips"></div>
+    <a class="maps-btn" id="mapsBtn" href="#" target="_blank" rel="noopener" aria-label="Open this place in Google Maps">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 1 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>
+      <span>Open in Google Maps</span>
+    </a>
+    <p class="maps-note" id="mapsNote"></p>
+  </section>
+
+  <div class="gallery-head">
+    <h3>Real Seorak · Field Photographs</h3>
+    <span class="hint">Tap a photo to enlarge</span>
+  </div>
+  <div class="gallery" id="gallery"></div>
+
+  <section class="credits" aria-label="Photo credits">
+    <h3>Photo credits</h3>
+    <ul id="creditList"></ul>
+  </section>
+
+  <div class="pager">
+    <button id="prevBtn" type="button">← Previous part</button>
+    <button id="nextBtn" type="button">Next part →</button>
+  </div>
+
+  <footer>
+    <div class="books">
+      <a href="https://joseon-soul.github.io/book1/" target="_blank" rel="noopener">Book 1 animated story</a>
+      <a href="https://joseon-soul.github.io/book2/" target="_blank" rel="noopener">Book 2 animated story</a>
+      <a href="https://joseon-soul.github.io/book3/" target="_blank" rel="noopener">Book 3 animated story</a>
+      <a href="https://joseon-soul.github.io/book4/" target="_blank" rel="noopener">Book 4 animated story</a>
+      <a href="https://joseonreborn.com" target="_blank" rel="noopener">joseonreborn.com</a>
+      <a href="https://www.instagram.com/joseonsoul_kr" target="_blank" rel="noopener">@joseonsoul_kr</a>
+    </div>
+    <p class="by">Story &amp; pictures by Joseon Soul</p>
+    <p class="fine">Field photographs from Wikimedia Commons under CC0, CC BY and CC BY-SA licenses. Full credits and sources are listed with each chapter above.</p>
+  </footer>
+
+</div>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-close" id="lbClose" type="button" aria-label="Close photo viewer">×</button>
+  <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous photo">‹</button>
+  <figure class="lb-figure">
+    <img id="lbImg" alt="">
+    <figcaption>
+      <p class="lb-count" id="lbCount"></p>
+      <p class="lb-title" id="lbTitle"></p>
+      <p class="lb-cap" id="lbCaption"></p>
+      <p class="lb-credit" id="lbCredit"></p>
+    </figcaption>
+  </figure>
+  <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next photo">›</button>
+</div>
+
+<script>
+(function(){
+  var PARTS = {
+    1: {
+      no: "Part One · Spring",
+      tabName: "One",
+      title: "The Mountain Wakes",
+      kr: "봄 · 산이 깨어나다",
+      story: "At the foot of Seoraksan, Sinheungsa Temple has welcomed travellers since 652 CE. In spring its courtyard blazes with pink azaleas while snow still clings to the granite peaks above. Hana tucks the brass compass into her pocket and follows the petal-dotted path up the mountain.",
+      chips: ["신흥사 Sinheungsa · temple founded 652 CE", "진달래 jindallae · azalea", "설악산 Seoraksan · Daecheongbong 1,708 m"],
+      place: "Sinheungsa Temple",
+      placeKr: "신흥사",
+      maps: "https://maps.google.com/?cid=14166462009936404875",
+      mapsNote: "1137 Seoraksan-ro, Seorak-dong, Sokcho-si, Gangwon-do",
+      photos: [
+        {
+          src: "photos/part1_1.jpg", w: 1200, h: 900,
+          title: "Azaleas at Sinheungsa Temple",
+          caption: "Pink azaleas in full bloom in the courtyard of Sinheungsa Temple, with the granite ridges of Seoraksan rising behind.",
+          author: "Flingsun", license: "CC BY-SA 4.0",
+          licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+          source: "https://commons.wikimedia.org/wiki/File:Sinheungsa_in_Seoraksan.jpg"
+        },
+        {
+          src: "photos/part1_2.jpg", w: 1200, h: 735,
+          title: "Pavilion at Sinheungsa Temple",
+          caption: "A painted pavilion at Sinheungsa Temple framed by green mountain foliage beneath the peaks of Seoraksan.",
+          author: "Bernard Gagnon", license: "CC0",
+          licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+          source: "https://commons.wikimedia.org/wiki/File:Sinheungsa_Temple_01.jpg"
+        }
+      ]
+    },
+    2: {
+      no: "Part Two · Summer",
+      tabName: "Two",
+      title: "Green and Loud",
+      kr: "여름 · 초록이 소리치는 산",
+      story: "Biryong Falls — the 'Flying Dragon Falls' — pours down a smooth granite wall into a jade-green pool deep in the Seorak valley. In summer the forest turns a loud, lush green, mist drifts off the water and cicadas ring from every tree. Hana splashes into the spray to cool her face.",
+      chips: ["비룡폭포 Biryongpokpo · Flying Dragon Falls", "폭포 pokpo · waterfall", "계곡 gye-gok · valley stream"],
+      place: "Biryong Falls",
+      placeKr: "비룡폭포",
+      maps: "https://maps.google.com/?cid=10472257634039554325",
+      mapsNote: "Seoraksan-ro, Seorak-dong, Sokcho-si, Gangwon-do",
+      photos: [
+        {
+          src: "photos/part2_1.jpg", w: 1200, h: 855,
+          title: "Biryong Falls in the Green Forest",
+          caption: "Biryong Falls — the 'Flying Dragon Falls' — dropping down a smooth granite wall into its clear emerald pool.",
+          author: "Jhkangphoto (Jinhyo Kang)", license: "CC BY-SA 4.0",
+          licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+          source: "https://commons.wikimedia.org/wiki/File:Jhk_(16)%EC%84%A4%EC%95%85.jpg"
+        },
+        {
+          src: "photos/part2_2.jpg", w: 1067, h: 1600,
+          title: "Biryong Falls, Portrait View",
+          caption: "A tall portrait view of Biryong Falls pouring into the pool below, framed by deep summer greenery.",
+          author: "Olga Lipunova", license: "CC BY-SA 3.0",
+          licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+          source: "https://commons.wikimedia.org/wiki/File:%EB%B9%84%EB%A3%A1%ED%8F%AD%ED%8F%AC_%EC%84%A4%EC%95%85%EC%82%B0.jpg"
+        }
+      ]
+    },
+    3: {
+      no: "Part Three · Autumn",
+      tabName: "Three",
+      title: "The Mountain Turns Red",
+      kr: "가을 · 산이 붉게 물들다",
+      story: "Ulsanbawi is a crown of six giant granite peaks. Legend says it walked down from Mount Geumgang and stayed because this place was too beautiful to leave. From late October the slopes beneath its pale walls glow red, orange and gold. Hana tosses a handful of maple leaves into the wind.",
+      chips: ["울산바위 Ulsanbawi · granite ridge ~873 m", "단풍 dan-pung · autumn leaves", "능선 neung-seon · ridge"],
+      place: "Ulsanbawi",
+      placeKr: "울산바위",
+      maps: "https://maps.google.com/?cid=9340795985930568545",
+      mapsNote: "Seorak-dong, Sokcho-si, Gangwon-do",
+      photos: [
+        {
+          src: "photos/part3_1.jpg", w: 1200, h: 900,
+          title: "Ulsanbawi in Autumn",
+          caption: "Hiking toward Ulsanbawi in the fall: pale granite walls rise above trees touched with autumn colour.",
+          author: "Elananna", license: "CC BY-SA 3.0",
+          licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+          source: "https://commons.wikimedia.org/wiki/File:Seoraksan_%EC%84%A4%EC%95%85%EC%82%B0_09.jpg"
+        },
+        {
+          src: "photos/part3_2.jpg", w: 1200, h: 800,
+          title: "The Granite Crags of Ulsanbawi",
+          caption: "The great granite crags of Ulsanbawi with a wind-bent pine, photographed in late November.",
+          author: "kallerna", license: "CC BY-SA 4.0",
+          licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+          source: "https://commons.wikimedia.org/wiki/File:Seoraksan_National_Park_Korea_13.jpg"
+        }
+      ]
+    },
+    4: {
+      no: "Part Four · Winter",
+      tabName: "Four",
+      title: "The Quiet Promise",
+      kr: "겨울 · 고요한 약속",
+      story: "High on Mount Seorak, Bongjeongam Hermitage rests at about 1,224 m — the highest mountain hermitage in Korea. When the first snow settles on the peaks, the stone pagoda stands in the quiet cold, and the four-season ring on Hana's compass is at last complete.",
+      chips: ["봉정암 Bongjeongam · hermitage at ~1,224 m", "눈송이 nun-song-i · snowflake", "사계절 sa-gye-jeol · four seasons"],
+      place: "Bongjeongam Hermitage",
+      placeKr: "봉정암",
+      maps: "https://maps.google.com/?cid=4995171370968831983",
+      mapsNote: "1700 Baekdam-ro, Buk-myeon, Inje-gun, Gangwon-do",
+      photos: [
+        {
+          src: "photos/part4_1.jpg", w: 1018, h: 1600,
+          title: "The Five-Story Stone Pagoda of Bongjeongam",
+          caption: "The five-story stone pagoda of Bongjeongam hermitage on its high ridge, wrapped in drifting mountain mist.",
+          author: "손묵광 (Son Muk-gwang)", license: "CC BY-SA 4.0",
+          licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+          source: "https://commons.wikimedia.org/wiki/File:%EB%B4%89%EC%A0%95%EC%95%94%EC%84%9D%ED%83%91.jpg"
+        },
+        {
+          src: "photos/part4_2.jpg", w: 1200, h: 800,
+          title: "Snow-Covered Ulsanbawi",
+          caption: "Fresh snow on the rocky peaks of Ulsanbawi beneath heavy winter clouds.",
+          author: "SEUNGMIN WOO", license: "CC BY-SA 3.0",
+          licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+          source: "https://commons.wikimedia.org/wiki/File:%EC%84%A4%EC%95%85%EC%82%B0_%EC%9A%B8%EC%82%B0%EB%B0%94%EC%9C%84_2.jpg"
+        },
+        {
+          src: "photos/part4_3.jpg", w: 1200, h: 675,
+          title: "Winter on the Seoraksan Ridge",
+          caption: "Snow-laden pines and sunlit white ridges in the Seoraksan mountains in early winter.",
+          author: "Educational Broadcasting System (EBS)", license: "CC BY 4.0",
+          licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+          source: "https://commons.wikimedia.org/wiki/File:Winter_Seoraksan_2017.jpg"
+        }
+      ]
+    }
+  };
+  var ORDER = [1,2,3,4];
+  var NAMES = {1:"One",2:"Two",3:"Three",4:"Four"};
+  var current = 1;
+  var videoState = null; // loaded from videos.json when present
+
+  var video  = document.getElementById("player");
+  var source = document.getElementById("source");
+  var slot   = document.getElementById("videoSlot");
+  var slotTitle = document.getElementById("slotTitle");
+  var elNo    = document.getElementById("partNo");
+  var elTitle = document.getElementById("partTitle");
+  var elKr    = document.getElementById("partKr");
+  var elStory = document.getElementById("partStory");
+  var elChips = document.getElementById("partChips");
+  var mapsBtn = document.getElementById("mapsBtn");
+  var mapsNote = document.getElementById("mapsNote");
+  var gallery = document.getElementById("gallery");
+  var creditList = document.getElementById("creditList");
+  var prevBtn = document.getElementById("prevBtn");
+  var nextBtn = document.getElementById("nextBtn");
+  var tabs = document.querySelectorAll(".tab");
+
+  // ---- lightbox ----
+  var lb = document.getElementById("lightbox");
+  var lbImg = document.getElementById("lbImg");
+  var lbCount = document.getElementById("lbCount");
+  var lbTitle = document.getElementById("lbTitle");
+  var lbCaption = document.getElementById("lbCaption");
+  var lbCredit = document.getElementById("lbCredit");
+  var lbPrev = document.getElementById("lbPrev");
+  var lbNext = document.getElementById("lbNext");
+  var lbClose = document.getElementById("lbClose");
+  var lbIdx = 0;
+  var lbPhotos = [];
+  var lastFocus = null;
+
+  function esc(s){
+    return String(s).replace(/[&<>"']/g, function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];
+    });
+  }
+
+  function showLightbox(i){
+    if(!lbPhotos.length) return;
+    lbIdx = (i + lbPhotos.length) % lbPhotos.length;
+    var p = lbPhotos[lbIdx];
+    lbImg.src = p.src;
+    lbImg.alt = p.title;
+    lbCount.textContent = (lbIdx + 1) + " / " + lbPhotos.length;
+    lbTitle.textContent = p.title;
+    lbCaption.textContent = p.caption;
+    lbCredit.innerHTML = "Photo: " + esc(p.author) + " · " + esc(p.license) +
+      " · <a href=\"" + esc(p.source) + "\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>" +
+      " · <a href=\"" + esc(p.licenseUrl) + "\" target=\"_blank\" rel=\"noopener\">license</a>";
+    lbPrev.disabled = lbPhotos.length < 2;
+    lbNext.disabled = lbPhotos.length < 2;
+    lb.hidden = false;
+    document.body.style.overflow = "hidden";
+  }
+  function closeLightbox(){
+    lb.hidden = true;
+    document.body.style.overflow = "";
+    if(lastFocus && lastFocus.focus){ try{ lastFocus.focus(); }catch(e){} }
+  }
+  lbClose.addEventListener("click", closeLightbox);
+  lbPrev.addEventListener("click", function(){ showLightbox(lbIdx - 1); });
+  lbNext.addEventListener("click", function(){ showLightbox(lbIdx + 1); });
+  lb.addEventListener("click", function(e){ if(e.target === lb) closeLightbox(); });
+  document.addEventListener("keydown", function(e){
+    if(!lb.hidden){
+      if(e.key === "Escape") closeLightbox();
+      if(e.key === "ArrowLeft") showLightbox(lbIdx - 1);
+      if(e.key === "ArrowRight") showLightbox(lbIdx + 1);
+    }
+  });
+
+  // ---- video slot ----
+  function applyVideo(n){
+    var p = PARTS[n];
+    var ready = !!(videoState && videoState.ready && videoState.parts && videoState.parts[n]);
+    if(ready){
+      try { video.pause(); } catch(e){}
+      source.src = videoState.parts[n];
+      video.load();
+      video.hidden = false;
+      slot.hidden = true;
+    } else {
+      try { video.pause(); } catch(e){}
+      video.hidden = true;
+      slot.hidden = false;
+      slotTitle.textContent = "Part " + NAMES[n] + " · " + p.title;
+    }
+  }
+
+  function render(n, push){
+    var p = PARTS[n];
+    current = n;
+
+    elNo.textContent = p.no;
+    elTitle.textContent = p.title;
+    elKr.textContent = p.kr;
+    elStory.textContent = p.story;
+
+    elChips.innerHTML = "";
+    p.chips.forEach(function(text){
+      var s = document.createElement("span");
+      s.className = "chip";
+      s.textContent = text;
+      elChips.appendChild(s);
+    });
+
+    mapsBtn.href = p.maps;
+    mapsBtn.setAttribute("aria-label", "Open " + p.place + " in Google Maps");
+    mapsNote.textContent = p.place + " · " + p.mapsNote;
+
+    // gallery
+    gallery.innerHTML = "";
+    gallery.className = "gallery" + (p.photos.length === 1 ? " single" : "");
+    lbPhotos = p.photos;
+    p.photos.forEach(function(ph, i){
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "photo";
+      b.setAttribute("aria-label", "Enlarge photo: " + ph.title);
+      b.innerHTML =
+        "<img src=\"" + esc(ph.src) + "\" width=\"" + ph.w + "\" height=\"" + ph.h +
+        "\" alt=\"" + esc(ph.caption) + "\" loading=\"lazy\">" +
+        "<span class=\"zoom\" aria-hidden=\"true\">⤢</span>" +
+        "<span class=\"photo-cap\">" + esc(ph.title) +
+        "<small>" + esc(ph.author) + " · " + esc(ph.license) + "</small></span>";
+      b.addEventListener("click", function(){
+        lastFocus = b;
+        showLightbox(i);
+      });
+      gallery.appendChild(b);
+    });
+
+    // credits
+    creditList.innerHTML = "";
+    p.photos.forEach(function(ph){
+      var li = document.createElement("li");
+      li.innerHTML =
+        "<span class=\"ct\">" + esc(ph.title) + "</span>" +
+        esc(ph.author) + " · <a href=\"" + esc(ph.licenseUrl) + "\" target=\"_blank\" rel=\"noopener\">" +
+        esc(ph.license) + "</a> · <a href=\"" + esc(ph.source) + "\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons source</a>";
+      creditList.appendChild(li);
+    });
+
+    // video
+    applyVideo(n);
+
+    // tabs + title
+    tabs.forEach(function(t){
+      t.setAttribute("aria-selected", String(Number(t.dataset.part) === n));
+    });
+    document.title = "Part " + NAMES[n] + " · Hana's Time-Slip to Joseon, Book 5";
+
+    prevBtn.disabled = n === ORDER[0];
+    nextBtn.disabled = n === ORDER[ORDER.length - 1];
+    prevBtn.textContent = n > 1 ? "← Part " + NAMES[n-1] : "← Previous part";
+    nextBtn.textContent = n < 4 ? "Part " + NAMES[n+1] + " →" : "Next part →";
+
+    if(push && window.history && window.history.replaceState){
+      try { window.history.replaceState(null, "", "?part=" + n); } catch(e){}
+    }
+  }
+
+  function go(n){
+    n = Math.min(4, Math.max(1, n));
+    if(n !== current) render(n, true);
+  }
+
+  tabs.forEach(function(t){
+    t.addEventListener("click", function(){ go(Number(t.dataset.part)); });
+  });
+  prevBtn.addEventListener("click", function(){ go(current - 1); });
+  nextBtn.addEventListener("click", function(){ go(current + 1); });
+  document.addEventListener("keydown", function(e){
+    if(!lb.hidden) return;
+    if(e.key === "ArrowRight") go(current + 1);
+    if(e.key === "ArrowLeft")  go(current - 1);
+  });
+
+  function initialPart(){
+    var m = /[?&]part=([1-4])\b/.exec(window.location.search);
+    return m ? Number(m[1]) : 1;
+  }
+
+  // Optional video manifest: { "ready": false, "parts": {"1": "part1_30s_story.mp4", ...} }
+  // Kept separate so the page never requests a video file that does not exist yet.
+  function loadVideoManifest(){
+    if(typeof fetch !== "function"){ render(initialPart(), false); return; }
+    fetch("videos.json", {cache: "no-store"})
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(v){
+        videoState = v && v.parts ? v : null;
+        render(initialPart(), false);
+      })
+      .catch(function(){ videoState = null; render(initialPart(), false); });
+  }
+  loadVideoManifest();
+})();
+</script>
+</body>
+</html>
